@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "actualizadoEn": "2026-10-05",
+  "actualizadoEn": "2026-12-01",
   "fuente": "Verificado con Secretarías de Movilidad oficiales y prensa local (julio 2026 — rotaciones del segundo semestre; entradas de taxi para Pasto y Popayán)",
   "exenciones": {
     "Bogotá": {
@@ -219,8 +219,9 @@
       {
         "title": "Pico y Placa — Particular y Moto",
         "tipoVehiculo": "particular",
-        "source": "Decreto 135 de 2026 — Alcaldía de Armenia",
-        "nota": "Aplica en todo el perímetro urbano, 7:00 a.m. a 7:00 p.m. continuo. Prórroga por 6 meses (obras).",
+        "source": "Alcaldía de Armenia — medida vigente en diciembre de 2026 (antes Decreto 135 de 2026)",
+        "nota": "Aplica en todo el perímetro urbano, de lunes a viernes de 7:00 a.m. a 7:00 p.m. continuo. La Alcaldía la mantiene en diciembre de 2026, aunque la prórroga del Decreto 135 vencía en noviembre. Además, en el cuadrante norte (calles 2 a 10 Norte, entre las avenidas Bolívar y Centenario) se restringe otro par de dígitos de 7:00 a 8:30 a.m. y de 5:30 a 7:00 p.m.: lun 1-2, mar 3-4, mié 5-6, jue 7-8, vie 9-0. Verifica en la fuente oficial.",
+        "urlConsulta": "https://www.armenia.gov.co/",
         "sistema": "rotacionDiaria",
         "ventanas": [{ "inicio": "07:00", "fin": "19:00" }],
         "aplicaMotos": true,
