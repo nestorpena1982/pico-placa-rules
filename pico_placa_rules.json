@@ -80,7 +80,8 @@
         "title": "Pico y Placa — Particular",
         "tipoVehiculo": "particular",
         "source": "Decreto 0015 de 2026 — Alcaldía de Cartagena (4ª rotación, 5 oct 2026 – 22 ene 2027)",
-        "nota": "⚠️ Del 11 de diciembre de 2026 al 22 de enero de 2027 rige pico y placa de 24 horas (6:00 a.m. a 6:00 a.m. del día siguiente), de lunes a viernes excepto festivos. Verifica en cartagena.gov.co.",
+        "nota": "Rige de lunes a viernes (excepto festivos), de 7:00 a 9:00 a.m. y de 6:00 a 8:00 p.m., según el Decreto 0015 de 2026. ⚠️ Temporada de fin de año: la prensa local informa de un pico y placa de 24 horas solo en algunos barrios turísticos (Centro, Getsemaní, Bocagrande, Manga, entre otros) del 14 de diciembre de 2026 al 15 de enero de 2027, con los mismos dígitos, pero el DATT aclaró el 11 de diciembre que aún no había decreto. Si vas a esos sectores, confírmalo en los canales oficiales.",
+        "urlConsulta": "https://www.cartagena.gov.co/noticias",
         "sistema": "rotacionDiaria",
         "ventanas": [
           { "inicio": "07:00", "fin": "09:00" },
