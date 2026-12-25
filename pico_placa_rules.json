@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "actualizadoEn": "2026-12-01",
+  "actualizadoEn": "2026-12-25",
   "fuente": "Verificado con Secretarías de Movilidad oficiales y prensa local (julio 2026 — rotaciones del segundo semestre; entradas de taxi para Pasto y Popayán)",
   "exenciones": {
     "Bogotá": {
@@ -120,7 +120,7 @@
         "title": "Pico y Placa — Particular y Moto",
         "tipoVehiculo": "particular",
         "source": "Dirección de Tránsito de Bucaramanga (rotación trimestral oct–dic 2026, vigente desde el 5 de octubre)",
-        "nota": "Los sábados también hay pico y placa, de 9:00 a.m. a 1:00 p.m., pero solo para un par de dígitos que cambia cada sábado (no sigue la tabla de lunes a viernes). Por eso el sábado no podemos calcularlo: confírmalo en transitobucaramanga.gov.co. ⚠️ Rotación trimestral: cambia de nuevo en enero de 2027.",
+        "nota": "Los sábados también hay pico y placa, de 9:00 a.m. a 1:00 p.m., pero solo para un par de dígitos que cambia cada sábado (no sigue la tabla de lunes a viernes). Por eso el sábado no podemos calcularlo: confírmalo en transitobucaramanga.gov.co. ⚠️ Fin de año: según la Resolución 804 de 2026 de la Dirección de Tránsito, el pico y placa de vehículos particulares está SUSPENDIDO desde el lunes 28 de diciembre de 2026 y vuelve el martes 12 de enero de 2027 (los taxis siguen con su restricción). Los dígitos de esta tabla son los de oct–dic 2026; la rotación de 2027 aún no se ha anunciado.",
         "sistema": "rotacionDiaria",
         "ventanas": [{ "inicio": "06:00", "fin": "20:00" }],
         "aplicaMotos": true,
